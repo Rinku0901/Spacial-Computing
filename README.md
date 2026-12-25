@@ -1,16 +1,46 @@
-# React + Vite
+# 🚀 AlgoSpace 3D — Spatial Computing Algorithm Visualizer
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+> **Don't just read algorithms. Step inside them in 3D.**
 
-Currently, two official plugins are available:
+**AlgoSpace 3D** is an interactive, dark-glassmorphism spatial computing visualizer built with **React**, **Three.js**, and **React Three Fiber**. Watch 12 classic algorithms come alive with customizable side-by-side **Race Mode**, musical **audio sonification**, **time-travel scrubbing**, live **pseudocode highlighting**, **quiz mode**, and **AI voice narration**.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## ✨ Why It Stands Out
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **⚔️ Custom Head-to-Head Race Mode** — Pit *any* two sorting algorithms against each other (e.g., **Bubble vs. Quick**, **Insertion vs. Merge**) in side-by-side 3D arenas on the exact same array.
+- **⏱️ Time-Travel Playback Scrubber** — Pause mid-swap, step backward/forward, or drag the timeline slider to inspect any exact moment.
+- **💻 Live Pseudocode Sync** — The exact line of pseudocode currently executing glows cyan in real time.
+- **🎵 Audio Sonification & 🔊 Voice Narration** — Web Audio API maps pillar heights to musical pitches, paired with optional step-by-step speech narration.
+- **🧠 Predict-the-Next-Step Quiz Mode** — Auto-pauses before swaps so learners can guess the next move and build a streak.
+- **🎮 Interactive Controls** — Enter custom arrays, load presets (*Nearly Sorted*, *Reverse*, *Maze*), click 3D tiles to draw walls, and switch camera angles (*3D Iso*, *Top 2D*, *Front*).
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## 🧩 12 Algorithms Across 4 Spatial Modes
+
+| Mode | Algorithms Included | Visual Representation |
+| :--- | :--- | :--- |
+| **Sorting** | Bubble, Selection, Insertion, Merge, Quick Sort | 3D pillars with live values & floor indices |
+| **Pathfinding** | Dijkstra's, A* Search, BFS, DFS | Interactive 3D grid with clickable walls |
+| **Graph & Routes** | TSP (Nearest Neighbor), Prim's MST | Floating 3D nodes & glowing route edges |
+| **Searching** | Binary Search | Sorted 3D array with active highlight checks |
+
+---
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React, Vite
+- **3D Engine:** Three.js, `@react-three/fiber`, `@react-three/drei`
+- **Audio & Voice:** Web Audio API, Web Speech API (`speechSynthesis`)
+- **UI:** Custom CSS with dark glassmorphism HUD
+
+---
+
+## 🚀 Run Locally
+
+```bash
+git clone [https://github.com/Rinku0901/Spacial-Computing.git](https://github.com/Rinku0901/Spacial-Computing.git)
+cd Spacial-Computing
+npm install
+npm run dev
